@@ -1,0 +1,63 @@
+@media (min-width: 500px) {
+  .online {
+    display: none;
+  }
+  .man1 p {
+    display: none;
+  }
+  .nav-side {
+    display: none;
+  }
+}
+@media (min-width: 640px) {
+  .nav-side {
+    display: none;
+  }
+  .green {
+    display: none;
+  }
+  .online {
+    display: block;
+  }
+  .modaber {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+  }
+  .avtar1 {
+    width: 50%;
+    display: flex;
+    justify-content: left;
+    gap: 30px;
+
+    margin-top: 15px;
+  }
+  .man1 p {
+    display: block;
+  }
+}
+@media (min-width: 1200px) {
+  .header {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-areas:
+      "nav-side logo"
+      "nav-side logo";
+  }
+  .nav-side {
+    display: block;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    grid-area: nav-side;
+  }
+
+  .logo {
+    grid-area: logo;
+  }
+
+  .currently {
+    width: 90%;
+    display: flex;
+  }
+}
